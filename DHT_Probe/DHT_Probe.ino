@@ -6,11 +6,11 @@
 #include <PubSubClient.h>
 
 const char* ssid = "RockPile";
-const char* password = "jeanertron5000";
+const char* password = "password123";
 const char* mqtt_server = "192.168.50.2"; 
 const char* mqtt_id = "Probe_1"; // TODO
-const char* mqtt_user = "theAdmin";
-const char* mqtt_pass = "secret";
+const char* mqtt_user = "ted";
+const char* mqtt_pass = "password123";
 const char* mqtt_topic = "esp8266_DHT";
 
 #define DHTPIN 4

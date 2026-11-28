@@ -1,2 +1,3 @@
 *.AppImage
 /libraries/
+.vscode/settings.json

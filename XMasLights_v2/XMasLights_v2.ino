@@ -35,8 +35,8 @@
 const int STATUS_LED_PIN = 2;   // on-board LED: lit while WiFi is down
 
 // ---- Network ----
-const char* WIFI_SSID     = "RockPile2";
-const char* WIFI_PASSWORD = "jeanertron5000";
+// WIFI_SSID and WIFI_PASSWORD live in wifi_credentials.h (same folder) so the network is easy to change.
+#include "wifi_credentials.h"
 const char* HOSTNAME      = "xmaslights";
 
 // ---- Behaviour ----
